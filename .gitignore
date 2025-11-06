@@ -1,3 +1,33 @@
+# dependencies
+node_modules/
+
+# build outputs
+.next/
+out/
+dist/
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env*
+!.env.example
+
+# editor/system
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# misc
+.vercel/
+.turbo/
+coverage/
+**/*.local
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies

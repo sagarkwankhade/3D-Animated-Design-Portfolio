@@ -105,8 +105,11 @@ A huge shoutout to [Naresh Khatri](https://github.com/Naresh-Khatri/Portfolio) f
 
 Feel free to reach out to me for collaboration, feedback, or just to say hi! 😊
 
-- **Email:** abhijitzende75@gmail.com
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/zende-abhijit/)
+- **Email:** sagarwankhade425@gmail.com
+- **LinkedIn:** [Sagar Wankhade](https://www.linkedin.com/in/sagar-wankhade-225020297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- **GitHub:** [sagarkwankhade](https://github.com/sagarkwankhade)
+- **Instagram:** [engg_sagar_here](https://www.instagram.com/engg_sagar_here?igsh=c3g4anAxNHVxcmdv)
+- **Twitter/X:** [@sagar85269](https://x.com/sagar85269?t=8W-H2qmuQ5GjKNj54ln0dQ&s=09)
 
 ---
 

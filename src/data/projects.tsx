@@ -772,7 +772,7 @@ const projects: Project[] = [
   { // 01. AI Docker file optimizer project
     id: "aidockerfileoptimizer",
     category: "AI and DevOps",
-    title: "AI Dockerfile Optimizer",
+    title: "AI Dockerfile Optimizer - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/aidockerfileoptimizer/2.png",
     screenshots: ["1.png", "2.png", "3.png"],
     live: "https://ai-docker-file-optimizer.netlify.app/",
@@ -805,7 +805,7 @@ const projects: Project[] = [
   { // 02. FinanceMe project
     id: "financeme",
     category: "DevOps in Banking and Finance",
-    title: "FinanceMe: Complete DevOps Capstone Project",
+    title: "FinanceMe: Complete DevOps Capstone Project - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/financeme/1.png",
     screenshots: ["/assets/projects-screenshots/financeme/1.png"],
     skills: {
@@ -899,7 +899,7 @@ const projects: Project[] = [
   { // 03. Portfolio project
     id: "portfolio",
     category: "Portfolio",
-    title: "My Portfolio",
+    title: "My Portfolio - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/myportfolio/landing.png",
     screenshots: ["assets/projects-screenshots/myportfolio/landing.png"],
     live: "https://www.abhijitzende.com/",
@@ -965,7 +965,7 @@ const projects: Project[] = [
   { // 04. Smart parking assitant
     id: "smartparkingassitant",
     category: "IoT",
-    title: "Smart Parking Assistant",
+    title: "Smart Parking Assistant - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/smartparkingassitant/01.jpeg",
     screenshots: ["01.jpeg", "03.png"],
     live: "https://github.com/Abhiz2411/smart-parking-assistant",
@@ -999,7 +999,7 @@ const projects: Project[] = [
   { // 05. Smart Job Tracker project
     id: "smartjobtracker",
     category: "Full stack",
-    title: "Smart Job Tracker",
+    title: "Smart Job Tracker - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/smartjobtracker/02.png",
     screenshots: ["01.png", "02.png", "03.png","04.png","05.png","06.png","07.png"],
     live: "https://job-tracker-application-eight.vercel.app/",
@@ -1037,7 +1037,7 @@ const projects: Project[] = [
   { // 06. Savinder Puri portfolio project
     id: "savinderpurisportfolio",
     category: "Web Development",
-    title: "Savinder Puri Portfolio",
+    title: "Savinder Puri Portfolio - Sagar Wankhade Portfolio Design",
     src: "/assets/projects-screenshots/savinderpuriportfolio/01.png",
     screenshots: ["01.png", "02.png", "03.png","04.png","05.png"],
     live: "https://savinder-puri.vercel.app/",
@@ -1054,7 +1054,7 @@ const projects: Project[] = [
             Alchemist, with this responsive portfolio website. 🌐✨ Explore his inspiring journey, 
             milestones, and life-changing services blending tech and spirituality. Built with 
             modern tools like React and TypeScript, it’s a heartfelt tribute to a mentor who 
-            transforms lives. 💻🕊️ Crafted with ❤️ by Abhijit Zende! 🚀
+            transforms lives. 💻🕊️ Crafted with ❤️ by Sagar Wankhade! 🚀
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
